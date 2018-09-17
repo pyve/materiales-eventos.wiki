@@ -17,6 +17,7 @@ Wiki para la coordinación de entrevistas a la comunidad de PythonVE.
 * [Nhomar Geronimo](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Nhomar-Geronimo)
 * [Seraph](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Seraph)
 * [Luis Santana](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Luis-Santana)
+* Israel Fermín Montilla
 
 
     
