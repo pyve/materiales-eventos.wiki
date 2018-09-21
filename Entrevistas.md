@@ -19,6 +19,7 @@ Wiki para la coordinación de entrevistas a la comunidad de PythonVE.
 * [Luis Santana](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Luis-Santana)
 * [Israel Fermín Montilla](https://github.com/pyve/materiales-eventos/wiki/Entrevista-a-Israel-Ferm%C3%ADn-Montilla)
 * [Francisco Palm](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Francisco-Palm)
+* [Leonardo Caballero](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Leonardo-Caballero)
 
 
     
