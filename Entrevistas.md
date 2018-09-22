@@ -21,6 +21,9 @@ Wiki para la coordinación de entrevistas a la comunidad de PythonVE.
 * [Francisco Palm](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Francisco-Palm)
 * [Leonardo Caballero](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Leonardo-Caballero)
 
+# Posibles invitados
+* [Flavio Percoco](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Flavio-Percoco)
+
 
     
     
