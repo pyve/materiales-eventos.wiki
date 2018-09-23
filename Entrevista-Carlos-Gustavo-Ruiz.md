@@ -31,3 +31,29 @@ La cosa es que GeoNode es una aplicación para Infraestructuras de Datos Espacia
 Es bastante completo, aunque a veces medio latoso de instalar.
 
 Python tiene un montón de aplicaciones y bibliotecas para las geociencias. Y eso lo hace genial en este campo.
+
+
+# Video
+
+[![Entrevista](https://img.youtube.com/vi/eVb2HipUoI8/0.jpg)](https://www.youtube.com/watch?v=eVb2HipUoI8)
+<br>[Entrevista a Carlos Gustavo Ruiz | Python Venezuela 2018](https://www.youtube.com/watch?v=eVb2HipUoI8)
+
+# Datos adicionales
+
+Algunas tecnologías nombradas en la conversación fueron:
+
+- Lenguajes de programación: [Python](https://www.python.org/),
+  [Pascal](https://es.wikipedia.org/wiki/Pascal_(lenguaje_de_programaci%C3%B3n)),
+  [Basic](https://es.wikipedia.org/wiki/BASIC) y
+  [C](https://es.wikipedia.org/wiki/C_(lenguaje_de_programaci%C3%B3n)).
+- [Django](https://www.djangoproject.com/) y
+  [Flask](http://flask.pocoo.org/) como entornos de programación web.
+- [Infraestructura de Datos Espaciales](https://es.wikipedia.org/wiki/Infraestructura_de_Datos_Espaciales)
+- [PostgreSQL](https://www.postgresql.org/) y
+  [PostGIS](http://postgis.net/) para bases de datos espaciales.
+- [GeoNode](http://geonode.org/) como gestor de contenidos geográficos.
+- [GeoServer](http://geoserver.org/) para publicar.
+  [servicios de mapas](https://es.wikipedia.org/wiki/Open_Geospatial_Consortium).
+- [GeoNetwork](https://geonetwork-opensource.org/) para gestión de
+  [metadatos](https://es.wikipedia.org/wiki/Metadatos).
+- [VIM](https://www.vim.org/), que es el editor de texto que utilizo.
