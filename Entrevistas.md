@@ -23,7 +23,7 @@ Wiki para la coordinación de entrevistas a la comunidad de PythonVE.
 
 # Posibles invitados
 * [Flavio Percoco](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Flavio-Percoco)
-
+* [Favio Vazquez](https://github.com/pyve/materiales-eventos/wiki/Entrevista-Favio-Vazquez)
 
     
     
