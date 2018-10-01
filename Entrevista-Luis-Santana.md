@@ -1,5 +1,5 @@
-Nota: Este es tu wiki-entrevista. Añade lo que quieras.
-
 # Tema
 
+* visualización de datos con matplotlib?
+* requests: http for humans?
 * Devops, ansible?
