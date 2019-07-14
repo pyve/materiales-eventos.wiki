@@ -6,6 +6,8 @@
 
 **Audiencia**: Programadores
 
+**Requerimientos especiales**: 45 minutos
+
 
 * Popularidad de Python
   * Soporte:
