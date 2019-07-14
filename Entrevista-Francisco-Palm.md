@@ -1,6 +1,9 @@
 # Fecha: Jueves 18 de julio de 2019
 
-# Tópico: Ciencia de datos con Python
+# Tópico: Áreas de aplicación de Python / Ciencias Datos
+# Propósito: Persuadir
+# Audiencia: Personas iniciadas y curiosas por profundizar en las aplicaciones de Python
+# Requerimientos especiales 45 minutos.
 
 * Definición de Ciencia de Datos
   * Dificultades por lo amplio de la definición
