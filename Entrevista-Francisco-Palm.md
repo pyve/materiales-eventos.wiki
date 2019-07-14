@@ -1,4 +1,4 @@
-# Fecha
+# Fecha: Jueves 18 de julio de 2019
 
 # Tópico: Ciencia de datos con Python
 
